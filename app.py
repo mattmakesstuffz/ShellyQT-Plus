@@ -69,7 +69,6 @@ class ShellyEngine:
 
 # Two independent Shelly instances!
 chat_engine = ShellyEngine("Chat engine")
-title_engine = ShellyEngine("Title engine")
 
 
 @app.route("/")
@@ -125,8 +124,8 @@ def make_title():
 
 if __name__ == "__main__":
     app.run(
-        host="127.0.0.1",
-        port=5000,
+        host="0.0.0.0",
+        port=int(os.environ.get("PORT", "10000")),
         debug=False,
         use_reloader=False,
         threaded=True

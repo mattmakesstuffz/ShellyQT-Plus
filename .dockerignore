@@ -1,0 +1,9 @@
+.git
+backups/
+checkpoints/
+data/
+models/
+build/
+__pycache__/
+*.backup
+weights/shelly.bin
